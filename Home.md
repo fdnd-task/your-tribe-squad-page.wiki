@@ -1,8 +1,8 @@
 Welcome to the your-tribe-squad-page wiki!
 
-''' css
+``` css
 
 header {
 background: pink;
 }
-'''
+```
