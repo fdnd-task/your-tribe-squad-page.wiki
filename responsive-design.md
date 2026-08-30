@@ -4,7 +4,9 @@ Als je een squad page ontwerpt, moet je ervoor zorgen dat het op alle apparaten 
 
 Met responsive design zorg je ervoor dat jouw website het op alle apparaten, met allemaal verschillende groottes, andere schermen en verhoudingen, het goed doet.
 
-![responsive deisgn](responsive-design.jpg)
+
+<img alt="image" src="https://github.com/user-attachments/assets/9223f80a-dffb-4b89-831e-15c8886ad96c" />
+
 
 ### Schermgroottes en pixels
 Wat voor verschillende apparaten en pixels hebben jullie?
@@ -25,7 +27,8 @@ De devtools hebben ook handige functionaliteiten om je website te debuggen op ve
 1. Open de developer tools op een website, door een element te inspecteren met je rechtermuisknop.
 2. Klik op de “Device toolbar” knop
 
-<img width="1055" alt="Device mode toggle" src="https://github.com/user-attachments/assets/7be7048b-b0bc-4d1d-a98d-c490755d6463">
+<img alt="image" src="https://github.com/user-attachments/assets/480dc868-2a3a-44d7-aa74-80e39b5a7bd0" />
+
 
 Dit is een screenshot van Chrome, in de andere browsers zit het knopje misschien op een andere plek en in Safari kun je het via de menu bar “Develop” -> “Enter Responsive Design Mode” vinden.
 
