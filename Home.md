@@ -22,7 +22,7 @@ Elke squad krijgt een eigen squadpagina met een overzicht van alle visitekaartje
 
 Deze leertaak wordt behandeld in week 2 en 3 van Sprint 1. Er worden verschillende workshops aangeboden, met wekelijks een code-design review op vrijdag:
 
-- [Squad page ontwerpen en maken](https://github.com/fdnd-task/your-tribe-squad-page/wiki/squad-page-ontwerpen-en-maken) - Maandag
+- [Sprint planning Squad Page](https://github.com/fdnd-task/your-tribe-squad-page/wiki/sprint-planning-squad-page) - Maandag
 - [Team canvas](https://github.com/fdnd-task/your-tribe-squad-page/wiki/team-canvas) - Maandag
 - [Responsive Design](https://github.com/fdnd-task/your-tribe-squad-page/wiki/responsive-design) - Woensdag
 - [Code/Design review squad page](https://github.com/fdnd-task/your-tribe-squad-page/wiki/code-design-review-squadpage) - Vrijdag
