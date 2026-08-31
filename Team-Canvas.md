@@ -13,7 +13,7 @@ N.B.: Het invullen van het Team Canvas is natuurlijk geen garantie voor geslaagd
 ![image](https://github.com/user-attachments/assets/04f5be6a-08de-4026-91f3-075d80720a12)
 
 ### Uitgebreide versie
-<img width="2378" height="1682" alt="image" src="https://github.com/user-attachments/assets/d96503f6-d24b-48d5-a12e-725e3ed8a13b" />
+<img alt="image" src="https://github.com/user-attachments/assets/d96503f6-d24b-48d5-a12e-725e3ed8a13b" />
 
 
 
