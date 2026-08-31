@@ -9,13 +9,16 @@ Gebruik het élke keer als je een nieuwe opdracht met een nieuw team gaat aanpak
 
 N.B.: Het invullen van het Team Canvas is natuurlijk geen garantie voor geslaagd teamwerk. Het blijft gedeelde inzet, afstemming, en het nemen van verantwoording, waar bergen mee worden verzet.
 
+### Basic
 ![image](https://github.com/user-attachments/assets/04f5be6a-08de-4026-91f3-075d80720a12)
 
+### Uitgebreide versie
+<img width="2378" height="1682" alt="image" src="https://github.com/user-attachments/assets/d96503f6-d24b-48d5-a12e-725e3ed8a13b" />
 
 
 
 
-#### Aanpak
+### Aanpak
 
 Het Team Canvas invullen.
 
