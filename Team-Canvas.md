@@ -46,6 +46,7 @@ Stel **persoonlijke doelen** op (GOALS): Dit kan gaan over kennis (je wilt iets 
 
 ##### Bronnen
 
+- https://theteamcanvas.com
 - [Pro-tip: Een lijst met kernwaarden](https://www.desteven.nl/leiderschapsontwikkeling/modern-leiderschap/kernwaarden)
 
 
