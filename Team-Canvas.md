@@ -20,7 +20,7 @@ N.B.: Het invullen van het Team Canvas is natuurlijk geen garantie voor geslaagd
 
 ### Aanpak
 
-Het Team Canvas invullen.
+Het Team Canvas invullen. (In jaar 1 van de opleiding gebruik je de basic versie, in jaar 2 de uitgebreide versie)
 
 0. Kopieer het Team Canvas naar [Figma](https://www.figma.com/). Met Figma kun je tegelijk in hetzelfde bestand werken, wat we bij deze opdracht meerdere keren gaan doen. Maak een account aan als je dat nog niet hebt, en nodig elkaar uit in hetzelfde bestand. Daar kunnen jullie het Team Canvas gezamenlijk invullen.
 
