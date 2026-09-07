@@ -25,7 +25,7 @@ Doe de review samen met jouw groepje en bespreek alles wat je tegenkomt. Doe min
 
 0. Zorg dat de Issues van jullie _repository_ aan staan, en dat je site live staat via GitHub Pages, met een link erheen. En dat je de meest recente versie naar jullie online _repository_ hebt gepusht.
 
-ℹ️ Weet je niet meer hoe dat ging? Loop met je team nog even door [de stappen van vorige week](https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/visitekaartje-ontwerpen-maken-en-online-publiceren.md#integreren-15-min).
+ℹ️ Weet je niet meer hoe dat ging? Loop met je team nog even door [de stappen van vorige week](https://github.com/fdnd-task/your-tribe-profile-card/wiki/Visitekaartje-ontwerpen,-maken-en-online-publiceren#integreren-15-min).
 
 
 **Code/Design Review:**
