@@ -1,6 +1,6 @@
 _In de workshop Squad-Page van 7 september 2026 wordt behandeld wat je gaat doen._
 
-Volg onderstaande fases om met een team een squadpagina te ontwerpen en maken en op GitHub te publiceren.
+Volg onderstaande fases om met een team een squadpagina te ontwerpen, maken en op GitHub te publiceren.
 
 
 ## Analyseren
