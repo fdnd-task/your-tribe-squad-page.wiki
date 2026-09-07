@@ -1,4 +1,4 @@
-_In de workshop responsive-design van woensdag 9/9/2026 wordt behandeld wat Responsive Design is, waarom het belangrijk is en hoe je met een Media Query in CSS de layout voor verschillende schermen kan maken._
+_In de workshop responsive-design van ~~woensdag 9/9/2026~~ donderdag wordt behandeld wat Responsive Design is, waarom het belangrijk is en hoe je met een Media Query in CSS de layout voor verschillende schermen kan maken._
 
 Als je een squad page ontwerpt, moet je ervoor zorgen dat het op alle apparaten goed werkt. Heb web is niet een statische plek qua verhoudingen, zoals een krant of magazine. Elk device en elk scherm kan weer een eigen formaat en verhouding hebben.
 
