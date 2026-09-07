@@ -29,11 +29,11 @@ Jullie gaan als team één website maken. Jullie maken samen één ontwerp. Je w
 ### 3. Team Canvas invullen
 
 Als je in een team gaat werken, is het belangrijk om afspraken te maken over de samenwerking, zodat alle teamleden goed op één lijn zitten. 
-Vul met jouw team een Team Canvas in om een goed vertrekpunt voor jouw teamproject te hebben. Voor het invullen van het Team Canvas is een [Workshop met uitleg](team-canvas.md) beschikbaar. 
+Vul met jouw team een Team Canvas in om een goed vertrekpunt voor jouw teamproject te hebben. Voor het invullen van het Team Canvas is een [Workshop met uitleg](https://github.com/fdnd-task/your-tribe-squad-page/wiki/team-canvas) beschikbaar. 
 
 ### Bronnen Team Canvas invullen
 
-- [Workshop Team Canvas](team-canvas.md)
+- [Workshop Team Canvas](https://github.com/fdnd-task/your-tribe-squad-page/wiki/team-canvas)
 
 
 
