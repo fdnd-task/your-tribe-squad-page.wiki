@@ -79,8 +79,8 @@ body {
 4. Open het HTML file in een browser en check of het werkt. Gebruik devtools om te debuggen
 5. Voeg een _media query_ toe aan de CSS, om de achtergrondkleur te veranderen bij een bepaalde breedte
 6. Test in de browser of het werkt
-7. Advanced: Check het artikel [A Complete Guide to CSS Media Queries](https://css-tricks.com/a-complete-guide-to-css-media-queries/) en probeer verschillende technieken uit
-8. Advanced: Check het artikel [A Friendly Introduction to Container Queries](https://www.joshwcomeau.com/css/container-queries-introduction/). Als je media queries al goed snapt, probeer dan deze opdracht ook eens met container queries te maken! 
+7. Advanced: Check het artikel [A Complete Guide to CSS Media Queries](https://css-tricks.com/a-complete-guide-to-css-media-queries/) en probeer verschillende technieken uit 💪🏼
+8. Advanced: Check het artikel [A Friendly Introduction to Container Queries](https://www.joshwcomeau.com/css/container-queries-introduction/). Als je media queries al goed snapt, probeer dan deze opdracht ook eens met container queries te maken 💪🏼
 
 
 
