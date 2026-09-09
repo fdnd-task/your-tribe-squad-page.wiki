@@ -1,4 +1,4 @@
-_In de workshop responsive-design van ~~woensdag 9/9/2026~~ donderdag wordt behandeld wat Responsive Design is, waarom het belangrijk is en hoe je met een Media Query in CSS de layout voor verschillende schermen kan maken._
+_In de workshop responsive-design van ~~woensdag 9/9/2026~~ donderdag 10/9/2026 wordt behandeld wat Responsive Design is, waarom het belangrijk is en hoe je met een Media Query in CSS de layout voor verschillende schermen kan maken._
 
 Als je een squad page ontwerpt, moet je ervoor zorgen dat het op alle apparaten goed werkt. Heb web is niet een statische plek qua verhoudingen, zoals een krant of magazine. Elk device en elk scherm kan weer een eigen formaat en verhouding hebben.
 
@@ -80,13 +80,13 @@ body {
 5. Voeg een _media query_ toe aan de CSS, om de achtergrondkleur te veranderen bij een bepaalde breedte
 6. Test in de browser of het werkt
 7. Advanced: Check het artikel [A Complete Guide to CSS Media Queries](https://css-tricks.com/a-complete-guide-to-css-media-queries/) en probeer verschillende technieken uit
+8. Advanced: Check het artikel [A Friendly Introduction to Container Queries](https://www.joshwcomeau.com/css/container-queries-introduction/). Als je media queries al goed snapt, probeer dan deze opdracht ook eens met container queries te maken! 
 
 
 
 ### Breakpoints en Breakdown schets van de squad page
 
 Schets en maak een responsive design voor je squad page.
-
 
 
 <img width="1054" alt="" src="https://user-images.githubusercontent.com/1391509/190015653-16903c62-09bc-4047-a186-dc368d18242e.png">
@@ -104,13 +104,13 @@ Schets en maak een responsive design voor je squad page.
 7. Test regelmatig in je browser of je media query goed werkt. Test het ook op je mobiel.
 
 
-
 ### Bronnen 
 
 - [Statcounter mobile/desktop/tablet](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide)
 - [A Complete Guide to CSS Media Queries @ CSS Tricks](https://css-tricks.com/a-complete-guide-to-css-media-queries/)
 - [Beginner guide to Media Queries @ MDN](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Media_queries)
 - [Viewport meta tag @ MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Viewport_meta_tag)
+- [A Friendly Introduction to Container Queries](https://www.joshwcomeau.com/css/container-queries-introduction/)
 
 <!--
 - [Whatsmyviewport](https://whatismyviewport.com/)
