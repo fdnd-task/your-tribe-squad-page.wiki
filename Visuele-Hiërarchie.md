@@ -99,9 +99,11 @@ Door te experimenteren en verschillende variaties te maken en te bespreken met j
 #### Bronnen Visuele Hiërarchie
 
 - [Principles of User Interface Design, door Joshua Porter](http://bokardo.com/principles-of-user-interface-design/)
-- [Communicating a Message Through Visual Hierarchy](https://designmodo.com/visual-hierarchy/)
-- [Design Principles: Dominance, Focal Points And Hierarchy](https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/)
-- [Integrating Contrast Checks in Your Web Workflow](https://24ways.org/2014/integrating-contrast-checks-in-your-web-workflow)
-<!--- [Visual Hierarchy: How Well Does Your Design Communicate?](http://vanseodesign.com/web-design/visual-hierarchy/)-->
-<!-- - [Korte video over layout en compositie  @ YouTube](https://www.youtube.com/watch?v=a5KYlHNKQB8) -->
+- [Visual Hierarchy Explained. UI Design Principles for Beginners (Video)](https://www.youtube.com/watch?v=lFToIvzG0os)
+- [Layout en compositie (Video)](https://www.youtube.com/watch?v=a5KYlHNKQB8)
+- [Advanced 💪: Structuring Visuals: The Power of Visual Hierarchy](https://www.designyourway.net/blog/visual-hierarchy/)
+- [Advanced 💪: Design Principles: Dominance, Focal Points And Hierarchy](https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/)
+<!-- - [Integrating Contrast Checks in Your Web Workflow](https://24ways.org/2014/integrating-contrast-checks-in-your-web-workflow) -->
+<!-- - [Visual Hierarchy: How Well Does Your Design Communicate?](http://vanseodesign.com/web-design/visual-hierarchy/)-->
+
 
