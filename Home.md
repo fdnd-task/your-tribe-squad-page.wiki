@@ -25,7 +25,7 @@ Deze leertaak wordt behandeld in week 2 en 3 van Sprint 1. Er worden verschillen
 - [Sprint planning Squad Page](https://github.com/fdnd-task/your-tribe-squad-page/wiki/sprint-planning-squad-page) - Maandag
 - [Team canvas](https://github.com/fdnd-task/your-tribe-squad-page/wiki/team-canvas) - Maandag
 - [Responsive Design](https://github.com/fdnd-task/your-tribe-squad-page/wiki/responsive-design) - Woensdag
-- [Code/Design Review Squad Page](https://github.com/fdnd-task/your-tribe-squad-page/wiki/code-design-review-squad-page) - Vrijdag
+- [Code & Design Review Squad Page](https://github.com/fdnd-task/your-tribe-squad-page/wiki/code-&-design-review-squad-page) - Vrijdag
 - [Visuele Hiërarchie](https://github.com/fdnd-task/your-tribe-squad-page/wiki/visuele-hiërarchie) - Maandag week 2
 - [Wrap Up](https://github.com/fdnd-task/your-tribe-squad-page/wiki/wrap-up) - Woensdag week 2
 
