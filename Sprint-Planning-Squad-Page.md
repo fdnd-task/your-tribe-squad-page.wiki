@@ -2,6 +2,7 @@ _In de workshop Squad-Page van 7 september 2026 wordt behandeld wat je gaat doen
 
 Volg onderstaande fases om met een team een squadpagina te ontwerpen, maken en op GitHub te publiceren.
 
+<img width="1860" alt="" src="https://github.com/user-attachments/assets/c7474ff7-14d2-4a7c-8ca2-fe8cb331ee5b" />
 
 ## Analyseren
 
